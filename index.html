@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeautyBloom - Блог о красоте</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER - FLEX -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🌸</span>
+                <span class="logo-text">BeautyBloom</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">Главная</a>
+                <a href="about.html" class="nav-link">О нас</a>
+                <a href="contact.html" class="nav-link">Контакты</a>
+            </nav>
+            <div class="header-icons">
+                <span class="icon">🔍</span>
+                <span class="icon">👤</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO BANNER - FLEX -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">✨ Сияй каждый день ✨</h1>
+            <p class="hero-text">Советы по макияжу, уходу за кожей и стильные образы для настоящих принцесс</p>
+            <button class="hero-btn" onclick="alert('Добро пожаловать в BeautyBloom! 💗')">Открыть секреты</button>
+        </div>
+    </section>
+
+    <!-- ПОПУЛЯРНЫЕ КАТЕГОРИИ - GRID -->
+    <section class="categories">
+        <h2 class="section-title">📌 Популярные категории</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-icon">💄</div>
+                <h3>Макияж</h3>
+                <p>12 советов для идеального макияжа</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🧴</div>
+                <h3>Уход за кожей</h3>
+                <p>Корейский уход: 10 шагов</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">👗</div>
+                <h3>Мода и стиль</h3>
+                <p>Тренды весны 2026</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">💅</div>
+                <h3>Маникюр</h3>
+                <p>Новый дизайн ногтей</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">💇‍♀️</div>
+                <h3>Прически</h3>
+                <p>Легкие укладки на каждый день</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon">🧘‍♀️</div>
+                <h3>Здоровье</h3>
+                <p>Йога и зарядка для энергии</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- СВЕЖИЕ СТАТЬИ - GRID -->
+    <section class="articles">
+        <h2 class="section-title">📖 Свежие статьи</h2>
+        <div class="articles-grid">
+            <div class="article-card">
+                <div class="article-img pink-bg">💋</div>
+                <div class="article-content">
+                    <span class="article-category">Макияж</span>
+                    <h3>Мейкап без ошибок: советы для начинающих</h3>
+                    <p>Как правильно наносить тональный крем и выбирать тени...</p>
+                    <a href="#" class="read-more">Читать →</a>
+                </div>
+            </div>
+            <div class="article-card">
+                <div class="article-img purple-bg">🧖‍♀️</div>
+                <div class="article-content">
+                    <span class="article-category">Уход</span>
+                    <h3>Корейский уход за кожей: 10 шагов к идеалу</h3>
+                    <p>Тонеры, сыворотки, маски и увлажнение...</p>
+                    <a href="#" class="read-more">Читать →</a>
+                </div>
+            </div>
+            <div class="article-card">
+                <div class="article-img gold-bg">👠</div>
+                <div class="article-content">
+                    <span class="article-category">Мода</span>
+                    <h3>Что носить весной: 5 must-have вещей в гардеробе</h3>
+                    <p>Платья, жакеты и сумки, которые покорили подиумы...</p>
+                    <a href="#" class="read-more">Читать →</a>
+                </div>
+            </div>
+            <div class="article-card">
+                <div class="article-img blue-bg">💎</div>
+                <div class="article-content">
+                    <span class="article-category">Украшения</span>
+                    <h3>Как выбрать украшения под тип лица</h3>
+                    <p>Серьги, колье и браслеты: советы стилиста...</p>
+                    <a href="#" class="read-more">Читать →</a>
+                </div>
+            </div>
+            <div class="article-card">
+                <div class="article-img green-bg">💇</div>
+                <div class="article-content">
+                    <span class="article-category">Прически</span>
+                    <h3>5 легких причесок за 5 минут</h3>
+                    <p>Быстрые и красивые укладки для занятых девушек...</p>
+                    <a href="#" class="read-more">Читать →</a>
+                </div>
+            </div>
+            <div class="article-card">
+                <div class="article-img peach-bg">🧘</div>
+                <div class="article-content">
+                    <span class="article-category">Здоровье</span>
+                    <h3>Утренняя зарядка: 10 минут бодрости</h3>
+                    <p>Простые упражнения для энергии на весь день...</p>
+                    <a href="#" class="read-more">Читать →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СОВЕТ ЭКСПЕРТА - FLEX (2 колонки) -->
+    <section class="expert-tip">
+        <div class="expert-container">
+            <div class="expert-text">
+                <span class="expert-badge">👩‍⚕️ Совет эксперта</span>
+                <h2>Как выбрать уход за кожей зимой?</h2>
+                <p>Зимой кожа нуждается в особом увлажнении и защите. Используйте плотные кремы с церамидами и не забывайте про SPF даже в пасмурную погоду.</p>
+                <p>Также важно пить больше воды и использовать увлажнитель воздуха в помещении.</p>
+                <button class="expert-btn">Подробнее →</button>
+            </div>
+            <div class="expert-image">
+                <div class="expert-img-placeholder pink-bg">✨🧴✨</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОПУЛЯРНЫЕ СОВЕТЫ - GRID -->
+    <section class="tips">
+        <h2 class="section-title">💡 Популярные советы</h2>
+        <div class="tips-grid">
+            <div class="tip-card">
+                <span class="tip-icon">💄</span>
+                <h3>Как выбрать помаду</h3>
+                <p>Подбирай оттенок под цветотип кожи...</p>
+            </div>
+            <div class="tip-card">
+                <span class="tip-icon">🧴</span>
+                <h3>Увлажнение кожи</h3>
+                <p>Пей воду и используй сыворотку...</p>
+            </div>
+            <div class="tip-card">
+                <span class="tip-icon">👗</span>
+                <h3>Базовый гардероб</h3>
+                <p>10 вещей, которые должны быть у каждой...</p>
+            </div>
+            <div class="tip-card">
+                <span class="tip-icon">💅</span>
+                <h3>Укрепление ногтей</h3>
+                <p>Домашние ванночки и масла...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- НОВОСТНАЯ ПОДПИСКА - FLEX -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h3>💌 Будь в курсе модных трендов</h3>
+            <p>Подпишись на рассылку и получай полезные советы каждую неделю</p>
+            <div class="subscribe-form">
+                <input type="email" placeholder="Твой email">
+                <button onclick="alert('Спасибо за подписку! 💕')">Подписаться</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER - GRID -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>🌸 BeautyBloom</h4>
+                <p>Красота и стиль для каждой девушки</p>
+                <p>© 2026 BeautyBloom Россия</p>
+            </div>
+            <div class="footer-section">
+                <h4>📋 Разделы</h4>
+                <a href="#">Макияж</a>
+                <a href="#">Уход за кожей</a>
+                <a href="#">Мода и стиль</a>
+                <a href="#">Прически</a>
+                <a href="#">Здоровье</a>
+            </div>
+            <div class="footer-section">
+                <h4>📞 Контакты</h4>
+                <p>+7 495 123-45-67</p>
+                <p>hello@beautybloom.ru</p>
+                <p>Москва, Тверская, 15</p>
+            </div>
+            <div class="footer-section">
+                <h4>🌐 Соцсети</h4>
+                <div class="social-links">
+                    <span>📘</span>
+                    <span>💬</span>
+                    <span>📸</span>
+                    <span>🎵</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
